@@ -7,9 +7,11 @@ export const useLogin = () => {
 
   return useMutation({
     mutationFn: authService.login,
+
     onSuccess: (data) => {
-      if (data.token) {
-        setAuth(data.token, data.user);
+      const { accessToken, refreshToken, user } = data.data;
+      if (accessToken && refreshToken) {
+        setAuth(accessToken, refreshToken, user);
       }
     },
   });

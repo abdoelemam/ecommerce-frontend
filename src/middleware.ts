@@ -3,14 +3,20 @@ import type { NextRequest } from 'next/server';
 
 export function middleware(request: NextRequest) {
   const token = request.cookies.get('token')?.value;
+  const { pathname } = request.nextUrl;
 
-  // Protect checkout route
-  if (request.nextUrl.pathname.startsWith('/checkout') && !token) {
-    return NextResponse.redirect(new URL('/login', request.url));
+  // Protected routes - require authentication
+  const protectedRoutes = ['/checkout', '/profile', '/wishlist', '/admin'];
+  const isProtected = protectedRoutes.some(route => pathname.startsWith(route));
+
+  if (isProtected && !token) {
+    const loginUrl = new URL('/login', request.url);
+    loginUrl.searchParams.set('redirect', pathname);
+    return NextResponse.redirect(loginUrl);
   }
 
   // Prevent logged-in users from accessing login/register
-  if ((request.nextUrl.pathname.startsWith('/login') || request.nextUrl.pathname.startsWith('/register')) && token) {
+  if ((pathname.startsWith('/login') || pathname.startsWith('/register')) && token) {
     return NextResponse.redirect(new URL('/', request.url));
   }
 
@@ -18,5 +24,5 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/checkout/:path*', '/login', '/register'],
+  matcher: ['/checkout/:path*', '/login', '/register', '/profile/:path*', '/wishlist/:path*', '/admin/:path*'],
 };

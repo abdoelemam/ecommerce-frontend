@@ -1,17 +1,18 @@
 import type { Metadata } from 'next';
-import { Inter, Geist } from 'next/font/google';
+import { Geist } from 'next/font/google';
+import { Cairo } from 'next/font/google';
 import './globals.css';
 import Providers from './Providers';
-import Navbar from '../components/layout/Navbar';
+import LayoutShell from '../components/layout/LayoutShell';
 import { cn } from "@/lib/utils";
+import { Toaster } from "sonner";
 
-const geist = Geist({subsets:['latin'],variable:'--font-sans'});
-
-const inter = Inter({ subsets: ['latin'] });
+const geist = Geist({ subsets: ['latin'], variable: '--font-sans' });
+const cairo = Cairo({ subsets: ['arabic', 'latin'], variable: '--font-arabic', weight: ['400', '500', '600', '700', '800', '900'] });
 
 export const metadata: Metadata = {
-  title: 'Ecommerce Pro',
-  description: 'Advanced Ecommerce Platform',
+  title: 'Aurora - Premium Shopping',
+  description: 'Experience the pinnacle of online shopping with Aurora',
 };
 
 export default function RootLayout({
@@ -20,13 +21,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={cn("font-sans", geist.variable)}>
-      <body className={inter.className}>
+    <html lang="en" dir="ltr" className={cn("font-sans", geist.variable, cairo.variable)} suppressHydrationWarning>
+      <body suppressHydrationWarning>
         <Providers>
-          <Navbar />
-          <main style={{ padding: '2rem' }}>
+          <LayoutShell>
             {children}
-          </main>
+          </LayoutShell>
+          <Toaster position="bottom-right" richColors />
         </Providers>
       </body>
     </html>
