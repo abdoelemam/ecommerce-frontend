@@ -86,7 +86,7 @@ export function ProductCard({ product }: { product: Product }) {
   };
 
   return (
-    <div className="group flex flex-col relative w-full transition-all duration-300 p-3 rounded-2xl border-2 border-transparent hover:border-primary/50 hover:shadow-xl hover:shadow-primary/5 bg-transparent hover:bg-white">
+    <div className="group flex flex-col relative w-full transition-all duration-300 p-3 rounded-2xl border-2 border-transparent hover:border-primary/50 hover:shadow-xl hover:shadow-primary/5 bg-transparent hover:bg-card">
       
       {/* Image Section */}
       <Link href={`/products/${product._id}?categoryId=${categoryId}`} className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl bg-[#F5F5F5] mb-4">
@@ -120,7 +120,7 @@ export function ProductCard({ product }: { product: Product }) {
             }
             toggleWishlist(product._id);
           }}
-          className="absolute top-3 end-3 h-9 w-9 rounded-full bg-white/80 backdrop-blur-sm shadow-sm hover:scale-105 transition-all text-gray-500 hover:text-gray-900 z-10"
+          className="absolute top-3 end-3 h-9 w-9 rounded-full bg-card/80 backdrop-blur-sm shadow-sm hover:scale-105 transition-all text-gray-500 hover:text-gray-900 z-10"
         >
           {isToggling ? (
             <Loader2 className="w-4 h-4 animate-spin" />

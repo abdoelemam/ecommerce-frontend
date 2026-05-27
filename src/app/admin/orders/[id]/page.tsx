@@ -91,7 +91,7 @@ export default function AdminOrderDetailsPage() {
             variant="ghost" 
             size="icon" 
             onClick={() => router.back()}
-            className="rounded-full hover:bg-white hover:shadow-lg transition-all"
+            className="rounded-full hover:bg-card hover:shadow-lg transition-all"
           >
             <ChevronLeft className="w-6 h-6" />
           </Button>
@@ -104,7 +104,7 @@ export default function AdminOrderDetailsPage() {
           </div>
         </div>
 
-        <div className="flex items-center gap-3 bg-white p-3 rounded-2xl border shadow-sm">
+        <div className="flex items-center gap-3 bg-card p-3 rounded-2xl border shadow-sm">
            <div className="px-3">
               <p className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mb-1">Operational State</p>
               <Select defaultValue={order.status?.toLowerCase()} onValueChange={handleStatusChange} disabled={isUpdating}>
@@ -252,7 +252,7 @@ export default function AdminOrderDetailsPage() {
               </CardHeader>
               <CardContent className="p-8 pt-4 space-y-4">
                  <div className="p-4 rounded-2xl border bg-slate-50 flex items-center gap-4">
-                    <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center font-black text-primary shadow-sm">
+                    <div className="w-10 h-10 rounded-full bg-card flex items-center justify-center font-black text-primary shadow-sm">
                        { getCustomerInitial(order.userId) }
                     </div>
                     <div>

@@ -51,7 +51,7 @@ export default function AdminDashboardPage() {
            <h1 className="text-4xl font-black tracking-tighter text-foreground italic uppercase">Command Center</h1>
            <p className="text-muted-foreground mt-1">Real-time intelligence and store performance metrics.</p>
         </div>
-        <div className="flex items-center gap-2 text-xs font-bold text-muted-foreground bg-white p-2 rounded-xl border border-border/50">
+        <div className="flex items-center gap-2 text-xs font-bold text-muted-foreground bg-card p-2 rounded-xl border border-border/50">
            <Activity className="w-4 h-4 text-emerald-500 animate-pulse" />
            Last Synchronized: {format(new Date(), "HH:mm:ss")}
         </div>
@@ -79,7 +79,7 @@ export default function AdminDashboardPage() {
 
       <div className="grid gap-8 lg:grid-cols-12">
         {/* Recent Activity Feed */}
-        <Card className="lg:col-span-8 border-none shadow-2xl shadow-slate-200/50 rounded-[2.5rem] bg-white overflow-hidden">
+        <Card className="lg:col-span-8 border-none shadow-2xl shadow-slate-200/50 rounded-[2.5rem] bg-card overflow-hidden">
           <CardHeader className="flex flex-row items-center justify-between p-8 pb-4">
              <div className="space-y-1">
                 <CardTitle className="text-2xl font-black tracking-tighter italic uppercase flex items-center gap-2">
@@ -143,7 +143,7 @@ export default function AdminDashboardPage() {
         </Card>
 
         {/* Global Distribution */}
-        <Card className="lg:col-span-4 border-none shadow-2xl shadow-slate-200/50 rounded-[2.5rem] bg-white">
+        <Card className="lg:col-span-4 border-none shadow-2xl shadow-slate-200/50 rounded-[2.5rem] bg-card">
            <CardHeader className="p-8 pb-4">
               <CardTitle className="text-xl font-black italic uppercase">Status Matrix</CardTitle>
            </CardHeader>

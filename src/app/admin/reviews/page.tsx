@@ -71,10 +71,10 @@ export default function AdminReviewsPage() {
       {/* Reviews Feed */}
       <div className="grid grid-cols-1 xl:grid-cols-2 gap-6">
         {reviews.map((review) => (
-          <div key={review._id} className="bg-white rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/40 overflow-hidden flex flex-col md:flex-row transition-all hover:border-primary/20">
+          <div key={review._id} className="bg-card rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/40 overflow-hidden flex flex-col md:flex-row transition-all hover:border-primary/20">
             {/* Product Snapshot */}
             <div className="w-full md:w-48 bg-slate-50 p-4 flex flex-col items-center justify-center border-b md:border-b-0 md:border-r border-slate-100">
-              <div className="relative w-24 h-24 rounded-2xl overflow-hidden shadow-md ring-4 ring-white mb-3 bg-white">
+              <div className="relative w-24 h-24 rounded-2xl overflow-hidden shadow-md ring-4 ring-white mb-3 bg-card">
                 {review.productId?.images?.[0]?.secure_url ? (
                   <Image 
                     src={review.productId.images[0].secure_url} 

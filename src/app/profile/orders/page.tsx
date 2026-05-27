@@ -117,7 +117,7 @@ export default function MyOrdersPage() {
                 
                 return (
                   <div key={item._id} className="flex gap-4 items-center bg-secondary/10 p-3 rounded-xl border border-border/40">
-                    <div className="relative w-16 h-16 shrink-0 bg-white rounded-md overflow-hidden ring-1 ring-border shadow-sm">
+                    <div className="relative w-16 h-16 shrink-0 bg-card rounded-md overflow-hidden ring-1 ring-border shadow-sm">
                       <Image src={imageUrl} alt={product.name || "Product"} fill className="object-cover" />
                     </div>
                     

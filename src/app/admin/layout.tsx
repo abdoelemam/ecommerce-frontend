@@ -141,7 +141,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
       {/* Main Layout Area */}
       <div className="flex-1 flex flex-col min-h-screen overflow-hidden">
         {/* Mobile Topbar */}
-        <header className="lg:hidden h-16 bg-white border-b border-border flex items-center justify-between px-4 sticky top-0 z-30">
+        <header className="lg:hidden h-16 bg-card border-b border-border flex items-center justify-between px-4 sticky top-0 z-30">
           <div className="flex items-center gap-3">
              <Button variant="ghost" size="icon" onClick={() => setIsMobileMenuOpen(true)}>
                <Menu className="w-6 h-6" />

@@ -159,7 +159,7 @@ export default function ProductVariants({ variants, basePrice, discount, fallbac
                     "min-w-[50px] h-11 px-3 rounded-lg border text-sm font-bold transition-colors",
                     isSelected
                       ? "bg-[#556B2F] text-white border-[#556B2F]"
-                      : "bg-white text-gray-700 border-gray-200 hover:border-gray-900 hover:text-gray-900"
+                      : "bg-card text-gray-700 border-gray-200 hover:border-gray-900 hover:text-gray-900"
                   )}
                 >
                   {size.toUpperCase()}

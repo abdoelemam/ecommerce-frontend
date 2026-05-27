@@ -59,7 +59,7 @@ export default function BrandsPage() {
               className="group rounded-2xl bg-card border border-border/40 overflow-hidden shadow-sm hover:shadow-xl hover:shadow-primary/10 transition-all duration-300 hover:-translate-y-1"
             >
               {/* Brand Logo */}
-              <div className="aspect-square relative bg-white flex items-center justify-center p-6 overflow-hidden">
+              <div className="aspect-square relative bg-card flex items-center justify-center p-6 overflow-hidden">
                 <Image
                   src={brand.image.secure_url}
                   alt={brand.name}

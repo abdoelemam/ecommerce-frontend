@@ -96,9 +96,6 @@ export default function Navbar() {
             <Link href="/about" className="hover:text-foreground flex items-center gap-1">
               {t('nav.about')} <ChevronDown className="w-3 h-3" />
             </Link>
-            <Link href="/help" className="hover:text-foreground flex items-center gap-1">
-              {t('nav.help')} <ChevronDown className="w-3 h-3" />
-            </Link>
           </div>
 
           <div className="flex items-center gap-1 sm:gap-2">

@@ -3,7 +3,7 @@ import Cookies from 'js-cookie';
 import { endpoints } from './endpoints';
 
 const axiosInstance = axios.create({
-  baseURL: process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000',
+  baseURL: process.env.NEXT_PUBLIC_API_URL || "https://ecommerce-backend-umber-sigma.vercel.app/",
   headers: {
     'Content-Type': 'application/json',
   },

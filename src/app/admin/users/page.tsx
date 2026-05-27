@@ -73,13 +73,13 @@ export default function AdminUsersPage() {
             placeholder="Search by name or email..." 
             value={search}
             onChange={handleSearch}
-            className="pl-10 h-12 rounded-2xl border-slate-200 bg-white shadow-sm focus:ring-primary/20"
+            className="pl-10 h-12 rounded-2xl border-slate-200 bg-card shadow-sm focus:ring-primary/20"
           />
         </div>
       </div>
 
       {/* Users Table Card */}
-      <div className="bg-white rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 overflow-hidden">
+      <div className="bg-card rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full text-left border-collapse">
             <thead>

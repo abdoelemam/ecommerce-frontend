@@ -131,7 +131,7 @@ export function MegaMenu() {
                                 className="group flex items-center p-2 -mx-2 rounded-lg hover:bg-secondary/30 transition-colors"
                               >
                                 {sub.image?.secure_url ? (
-                                  <div className="w-10 h-10 rounded-md overflow-hidden bg-white shrink-0 mr-3 border border-border/50">
+                                  <div className="w-10 h-10 rounded-md overflow-hidden bg-card shrink-0 mr-3 border border-border/50">
                                     <Image src={sub.image.secure_url} alt={sub.name} width={40} height={40} className="object-cover w-full h-full" />
                                   </div>
                                 ) : (
@@ -179,7 +179,7 @@ export function MegaMenu() {
                               <Link 
                                 key={brand._id}
                                 href={`/products?brandId=${brand._id}`}
-                                className="h-12 w-[120px] relative bg-secondary/20 hover:bg-white border text-center border-border/50 rounded-lg flex items-center justify-center overflow-hidden transition-all hover:shadow-md hover:border-primary/30 group"
+                                className="h-12 w-[120px] relative bg-secondary/20 hover:bg-card border text-center border-border/50 rounded-lg flex items-center justify-center overflow-hidden transition-all hover:shadow-md hover:border-primary/30 group"
                               >
                                 {brand.image?.secure_url ? (
                                   <Image 

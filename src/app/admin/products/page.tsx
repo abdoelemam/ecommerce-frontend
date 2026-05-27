@@ -110,26 +110,26 @@ export default function AdminProductsPage() {
 
       {/* Analytics Summary */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-         <div className="bg-white p-6 rounded-3xl border border-border/50 shadow-sm">
+         <div className="bg-card p-6 rounded-3xl border border-border/50 shadow-sm">
             <p className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mb-1">Total Items</p>
             <p className="text-3xl font-black">{filteredProducts.length}</p>
          </div>
-         <div className="bg-white p-6 rounded-3xl border border-border/50 shadow-sm">
+         <div className="bg-card p-6 rounded-3xl border border-border/50 shadow-sm">
             <p className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mb-1">Out of Stock</p>
             <p className="text-3xl font-black text-rose-500">{filteredProducts.filter(p => calculateStock(p) === 0).length}</p>
          </div>
-         <div className="bg-white p-6 rounded-3xl border border-border/50 shadow-sm">
+         <div className="bg-card p-6 rounded-3xl border border-border/50 shadow-sm">
             <p className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mb-1">On Sale</p>
             <p className="text-3xl font-black text-emerald-500">{filteredProducts.filter(p => p.discount > 0).length}</p>
          </div>
-         <div className="bg-white p-6 rounded-3xl border border-border/50 shadow-sm">
+         <div className="bg-card p-6 rounded-3xl border border-border/50 shadow-sm">
             <p className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mb-1">Avg Price</p>
             <p className="text-3xl font-black">${(filteredProducts.reduce((sum, p) => sum + p.price, 0) / (filteredProducts.length || 1)).toFixed(0)}</p>
          </div>
       </div>
 
       {/* Toolbar */}
-      <div className="flex flex-col sm:flex-row gap-4 items-center justify-between bg-white p-4 rounded-3xl border border-border/50">
+      <div className="flex flex-col sm:flex-row gap-4 items-center justify-between bg-card p-4 rounded-3xl border border-border/50">
         <div className="relative w-full sm:max-w-md">
           <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
           <Input 
@@ -150,7 +150,7 @@ export default function AdminProductsPage() {
       </div>
 
       {/* Product List */}
-      <div className="bg-white rounded-[2rem] border border-border/60 shadow-xl overflow-hidden">
+      <div className="bg-card rounded-[2rem] border border-border/60 shadow-xl overflow-hidden">
         <div className="overflow-x-auto min-h-[400px]">
           <table className="w-full text-sm text-left">
             <thead className="bg-slate-50/50 text-[10px] uppercase font-black tracking-widest text-slate-400 border-b border-border">

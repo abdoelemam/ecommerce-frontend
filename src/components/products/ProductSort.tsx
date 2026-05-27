@@ -40,7 +40,7 @@ export function ProductSort({
           placeholder="Search products..."
           value={searchQuery}
           onChange={(e) => onSearchChange(e.target.value)}
-          className="w-full pl-9 h-9 rounded-md border border-gray-200 bg-gray-50 focus:bg-white focus:ring-1 focus:ring-gray-300 transition-all text-sm"
+          className="w-full pl-9 h-9 rounded-md border border-gray-200 bg-gray-50 focus:bg-card focus:ring-1 focus:ring-gray-300 transition-all text-sm"
         />
       </div>
 
@@ -50,7 +50,7 @@ export function ProductSort({
           <Button
             variant="ghost"
             size="icon"
-            className={`h-7 w-7 rounded-[4px] transition-all ${viewMode === 'grid' ? 'bg-white shadow-sm text-gray-900' : 'text-gray-500 hover:text-gray-700'}`}
+            className={`h-7 w-7 rounded-[4px] transition-all ${viewMode === 'grid' ? 'bg-card shadow-sm text-gray-900' : 'text-gray-500 hover:text-gray-700'}`}
             onClick={() => onViewModeChange('grid')}
           >
             <LayoutGrid className="w-3.5 h-3.5" />
@@ -58,7 +58,7 @@ export function ProductSort({
           <Button
             variant="ghost"
             size="icon"
-            className={`h-7 w-7 rounded-[4px] transition-all ${viewMode === 'list' ? 'bg-white shadow-sm text-gray-900' : 'text-gray-500 hover:text-gray-700'}`}
+            className={`h-7 w-7 rounded-[4px] transition-all ${viewMode === 'list' ? 'bg-card shadow-sm text-gray-900' : 'text-gray-500 hover:text-gray-700'}`}
             onClick={() => onViewModeChange('list')}
           >
             <List className="w-3.5 h-3.5" />
@@ -67,10 +67,10 @@ export function ProductSort({
 
         {/* Sort Select */}
         <Select value={sortBy} onValueChange={(val) => val && onSortChange(val)}>
-          <SelectTrigger className="w-full sm:w-[160px] h-9 rounded-md border border-gray-200 bg-white hover:bg-gray-50 transition-all text-sm font-medium focus:ring-0 focus:ring-offset-0">
+          <SelectTrigger className="w-full sm:w-[160px] h-9 rounded-md border border-gray-200 bg-card hover:bg-gray-50 transition-all text-sm font-medium focus:ring-0 focus:ring-offset-0">
             <SelectValue placeholder="Sort By" />
           </SelectTrigger>
-          <SelectContent className="rounded-md border-gray-200 shadow-lg bg-white">
+          <SelectContent className="rounded-md border-gray-200 shadow-lg bg-card">
             <SelectItem value="newest" className="text-sm">Newest Arrival</SelectItem>
             <SelectItem value="price-low-high" className="text-sm">Price: Low to High</SelectItem>
             <SelectItem value="price-high-low" className="text-sm">Price: High to Low</SelectItem>

@@ -91,23 +91,23 @@ export default function AdminCouponsPage() {
 
       {/* Stats Cards */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
-         <div className="bg-white p-6 rounded-[2rem] border border-border/50 shadow-sm">
+         <div className="bg-card p-6 rounded-[2rem] border border-border/50 shadow-sm">
             <p className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mb-1">Total Codes</p>
             <p className="text-3xl font-black">{coupons?.length || 0}</p>
          </div>
-         <div className="bg-white p-6 rounded-[2rem] border border-border/50 shadow-sm">
+         <div className="bg-card p-6 rounded-[2rem] border border-border/50 shadow-sm">
             <p className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mb-1">Active</p>
             <p className="text-3xl font-black text-emerald-500">
                {coupons?.filter(c => !isExpired(c.expiresAt)).length || 0}
             </p>
          </div>
-         <div className="bg-white p-6 rounded-[2rem] border border-border/50 shadow-sm">
+         <div className="bg-card p-6 rounded-[2rem] border border-border/50 shadow-sm">
             <p className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mb-1">Redemptions</p>
             <p className="text-3xl font-black text-primary">
                {coupons?.reduce((sum, c) => sum + c.usedCount, 0) || 0}
             </p>
          </div>
-         <div className="bg-white p-6 rounded-[2rem] border border-border/50 shadow-sm">
+         <div className="bg-card p-6 rounded-[2rem] border border-border/50 shadow-sm">
             <p className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mb-1">Expired</p>
             <p className="text-3xl font-black text-rose-500">
                {coupons?.filter(c => isExpired(c.expiresAt)).length || 0}
@@ -115,7 +115,7 @@ export default function AdminCouponsPage() {
          </div>
       </div>
 
-      <div className="flex flex-col sm:flex-row gap-4 items-center justify-between bg-white p-4 rounded-3xl border border-border/50 shadow-sm">
+      <div className="flex flex-col sm:flex-row gap-4 items-center justify-between bg-card p-4 rounded-3xl border border-border/50 shadow-sm">
         <div className="relative w-full sm:max-w-md">
           <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
           <Input 
@@ -128,7 +128,7 @@ export default function AdminCouponsPage() {
       </div>
 
       {/* Coupons Table */}
-      <div className="bg-white rounded-[2rem] border border-border/60 shadow-xl overflow-hidden">
+      <div className="bg-card rounded-[2rem] border border-border/60 shadow-xl overflow-hidden">
         <div className="overflow-x-auto min-h-[400px]">
           <table className="w-full text-sm text-left">
             <thead className="bg-slate-50/50 text-[10px] uppercase font-black tracking-widest text-slate-400 border-b border-border">

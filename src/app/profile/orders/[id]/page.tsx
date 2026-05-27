@@ -177,7 +177,7 @@ export default function OrderDetailsPage() {
                       <tr key={item._id} className="hover:bg-secondary/5 transition-colors">
                         <td className="px-6 py-4">
                           <div className="flex items-center gap-4">
-                            <div className="relative w-12 h-12 rounded-md overflow-hidden bg-white shrink-0 border border-border">
+                            <div className="relative w-12 h-12 rounded-md overflow-hidden bg-card shrink-0 border border-border">
                               <Image src={imageUrl} alt={product?.name || "Product"} fill className="object-cover" />
                             </div>
                             <Link href={`/products/${product?._id}`} className="font-semibold hover:text-primary hover:underline line-clamp-2">

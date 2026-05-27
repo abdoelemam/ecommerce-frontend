@@ -93,7 +93,7 @@ export default function ProductDetailsPage() {
   }
 
   return (
-    <div className="min-h-screen bg-white pb-20 font-sans">
+    <div className="min-h-screen bg-background pb-20 font-sans">
       <div className="container mx-auto px-4 lg:px-8 py-6 max-w-screen-xl">
         
         {/* Breadcrumbs */}

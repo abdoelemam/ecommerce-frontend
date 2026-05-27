@@ -86,7 +86,7 @@ export default function AdminBrandsPage() {
       </div>
 
       {/* Toolbar */}
-      <div className="flex flex-col sm:flex-row gap-4 items-center justify-between bg-white p-4 rounded-3xl border border-border/50 shadow-sm">
+      <div className="flex flex-col sm:flex-row gap-4 items-center justify-between bg-card p-4 rounded-3xl border border-border/50 shadow-sm">
         <div className="relative w-full sm:max-w-md">
           <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
           <Input 
@@ -98,7 +98,7 @@ export default function AdminBrandsPage() {
         </div>
       </div>
 
-      <div className="bg-white rounded-[2rem] border border-border/60 shadow-xl overflow-hidden">
+      <div className="bg-card rounded-[2rem] border border-border/60 shadow-xl overflow-hidden">
         <div className="overflow-x-auto min-h-[400px]">
           <table className="w-full text-sm text-left">
             <thead className="bg-slate-50/50 text-[10px] uppercase font-black tracking-widest text-slate-400 border-b border-border">

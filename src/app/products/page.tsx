@@ -150,7 +150,7 @@ function ProductsPageContent() {
     <div className="min-h-screen bg-[#F7F7FA] font-sans">
       
       {/* Category Bubbles Row (Noon Style) */}
-      <div className="bg-white border-b border-gray-200 py-4">
+      <div className="bg-card border-b border-gray-200 py-4">
         <div className="container mx-auto max-w-screen-2xl px-4 overflow-x-auto no-scrollbar">
           <div className="flex items-center gap-6 min-w-max">
             {(categories ? categories.filter(c => !c.parentId) : TOP_CATEGORIES).map((cat: any, idx) => {
@@ -193,7 +193,7 @@ function ProductsPageContent() {
             )}
           </div>
           
-          <div className="bg-white p-1 rounded-lg border border-gray-200 shadow-sm w-full sm:w-auto">
+          <div className="bg-card p-1 rounded-lg border border-gray-200 shadow-sm w-full sm:w-auto">
              <ProductSort
                 totalItems={filteredProducts.length}
                 sortBy={sortBy}
@@ -209,7 +209,7 @@ function ProductsPageContent() {
         <div className="flex flex-col lg:flex-row gap-4">
 
           {/* Sidebar - Desktop Only */}
-          <aside className="hidden lg:block w-[280px] flex-shrink-0 bg-white p-5 rounded-lg border border-gray-200 self-start sticky top-24">
+          <aside className="hidden lg:block w-[280px] flex-shrink-0 bg-card p-5 rounded-lg border border-gray-200 self-start sticky top-24">
             <FilterSidebar
               products={products || []}
               allCategories={categories}
@@ -230,11 +230,11 @@ function ProductsPageContent() {
             <div className="lg:hidden mb-4">
               <Sheet>
                 <SheetTrigger className="w-full">
-                  <Button variant="outline" className="w-full bg-white border-gray-200 rounded-lg h-12 flex items-center justify-center gap-2 text-gray-700 font-bold pointer-events-none">
+                  <Button variant="outline" className="w-full bg-card border-gray-200 rounded-lg h-12 flex items-center justify-center gap-2 text-gray-700 font-bold pointer-events-none">
                     <SlidersHorizontal className="w-4 h-4" /> Filters & Categories
                   </Button>
                 </SheetTrigger>
-                <SheetContent side="left" className="w-[300px] sm:w-[350px] p-0 rounded-r-2xl bg-white">
+                <SheetContent side="left" className="w-[300px] sm:w-[350px] p-0 rounded-r-2xl bg-card">
                   <div className="h-full overflow-y-auto p-6">
                     <FilterSidebar
                       products={products || []}
@@ -271,7 +271,7 @@ function ProductsPageContent() {
                 ))}
               </div>
             ) : (
-              <div className="flex flex-col items-center justify-center py-24 bg-white rounded-lg border border-gray-200 text-center px-6">
+              <div className="flex flex-col items-center justify-center py-24 bg-card rounded-lg border border-gray-200 text-center px-6">
                 <div className="w-20 h-20 bg-gray-50 rounded-full flex items-center justify-center mb-4">
                   <LayoutGrid className="w-10 h-10 text-gray-300" />
                 </div>

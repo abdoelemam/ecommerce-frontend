@@ -109,13 +109,13 @@ export default function Home() {
         {/* Navigation Arrows */}
         <button 
           onClick={prevSlide}
-          className="absolute start-4 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white/80 hover:bg-white rounded-full flex items-center justify-center shadow-lg opacity-0 group-hover:opacity-100 transition-all z-10 text-gray-800 focus:outline-none"
+          className="absolute start-4 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-card/80 hover:bg-card rounded-full flex items-center justify-center shadow-lg opacity-0 group-hover:opacity-100 transition-all z-10 text-gray-800 focus:outline-none"
         >
           <ChevronLeft className="w-6 h-6 rtl:rotate-180" />
         </button>
         <button 
           onClick={nextSlide}
-          className="absolute end-4 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white/80 hover:bg-white rounded-full flex items-center justify-center shadow-lg opacity-0 group-hover:opacity-100 transition-all z-10 text-gray-800 focus:outline-none"
+          className="absolute end-4 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-card/80 hover:bg-card rounded-full flex items-center justify-center shadow-lg opacity-0 group-hover:opacity-100 transition-all z-10 text-gray-800 focus:outline-none"
         >
           <ChevronRight className="w-6 h-6 rtl:rotate-180" />
         </button>
@@ -126,7 +126,7 @@ export default function Home() {
             <button
               key={idx}
               onClick={() => setCurrentSlide(idx)}
-              className={`h-2 rounded-full transition-all duration-300 focus:outline-none ${currentSlide === idx ? 'bg-primary w-8' : 'bg-white/60 hover:bg-white w-2'}`}
+              className={`h-2 rounded-full transition-all duration-300 focus:outline-none ${currentSlide === idx ? 'bg-primary w-8' : 'bg-card/60 hover:bg-card w-2'}`}
             />
           ))}
         </div>
@@ -233,7 +233,7 @@ export default function Home() {
                  key={cat._id}
                  className="group flex flex-col items-center gap-4 min-w-[100px] md:min-w-[120px]"
                >
-                 <div className="w-24 h-24 md:w-[120px] md:h-[120px] relative rounded-full border-2 border-transparent group-hover:border-[#FBBF24] bg-white shadow-[0_0_15px_rgba(0,0,0,0.05)] transition-all flex items-center justify-center overflow-hidden p-2">
+                 <div className="w-24 h-24 md:w-[120px] md:h-[120px] relative rounded-full border-2 border-transparent group-hover:border-[#FBBF24] bg-card shadow-[0_0_15px_rgba(0,0,0,0.05)] transition-all flex items-center justify-center overflow-hidden p-2">
                     <div className="w-full h-full relative rounded-full overflow-hidden bg-gray-50 flex items-center justify-center">
                       {cat.image?.secure_url ? (
                         <Image src={cat.image.secure_url} alt={cat.name} fill className="object-cover group-hover:scale-110 transition-transform duration-500" />
